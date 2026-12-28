@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="src/AdventureCore/AdventureCore.csproj" />
+  <Project Path="tests/AdventureCore.Tests/AdventureCore.Tests.csproj" />
+  <Project Path="demo/AdventureCore.Demo.csproj" />
+</Solution>
